@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 700" width="300" height="700">
+  <!-- Мальчик в плоском стиле. Каждая часть — отдельная группа с id:
+       код находит её по имени и двигает (моргание, взгляд, рот, рука). -->
+  <g id="legs">
+    <rect x="112" y="520" width="38" height="165" rx="10" fill="#1c2128"/>
+    <rect x="158" y="520" width="38" height="165" rx="10" fill="#171b21"/>
+    <rect x="98" y="670" width="58" height="24" rx="11" fill="#0e1115"/>
+    <rect x="150" y="670" width="58" height="24" rx="11" fill="#0e1115"/>
+  </g>
+  <g id="backpack">
+    <rect x="192" y="300" width="80" height="185" rx="24" fill="#6b3a35"/>
+  </g>
+  <g id="body">
+    <rect x="95" y="282" width="142" height="258" rx="46" fill="#3b5566"/>
+    <rect x="150" y="300" width="10" height="220" rx="5" fill="#5c2f2b"/>
+  </g>
+  <g id="head">
+    <rect x="134" y="240" width="34" height="55" fill="#b98d6c"/>
+    <circle cx="150" cy="185" r="88" fill="#c99a77"/>
+    <circle cx="202" cy="214" r="16" fill="#b5806a" opacity="0.7"/>
+    <path id="hair" fill="#1d1b1c"
+      d="M66 178 C56 112 104 86 156 86 C214 86 252 124 240 200 L226 214 C222 178 214 152 196 140 C168 142 130 128 104 134 C86 146 74 160 66 178 Z"/>
+    <g id="brows">
+      <rect x="94" y="150" width="34" height="7" rx="3.5" fill="#1d1b1c"/>
+      <rect x="145" y="147" width="32" height="7" rx="3.5" fill="#1d1b1c"/>
+    </g>
+    <g id="eyes">
+      <ellipse cx="112" cy="185" rx="15" ry="17" fill="#e8e4da"/>
+      <ellipse cx="160" cy="183" rx="15" ry="17" fill="#e8e4da"/>
+      <g id="pupils">
+        <circle cx="108" cy="186" r="7.5" fill="#15161a"/>
+        <circle cx="156" cy="184" r="7.5" fill="#15161a"/>
+      </g>
+    </g>
+    <ellipse id="mouth" cx="128" cy="238" rx="11" ry="4" fill="#3a1f1c"/>
+  </g>
+  <g id="arm">
+    <rect x="92" y="298" width="42" height="200" rx="21" fill="#344c5b"/>
+    <circle cx="113" cy="500" r="20" fill="#c99a77"/>
+  </g>
+</svg>
